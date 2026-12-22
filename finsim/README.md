@@ -11,7 +11,7 @@ A FinSim é uma fintech **fictícia**. Todos os clientes, contas, valores e empr
 | Peça | Onde | Para que serve na palestra |
 |---|---|---|
 | Servidor MCP `finsim` | `src/mcp-server.js` | 21 ferramentas que o Claude usa para operar a fintech (consultar, validar, bloquear, decidir crédito...) |
-| Agente orquestrador | `CLAUDE.md` | Coordena os setores e consolida o resultado |
+| Agente orquestrador | `AGENTS.md` (importado pelo `CLAUDE.md`) | Coordena os setores e consolida o resultado |
 | 6 subagentes, um por setor | `.claude/agents/` | Atendimento, Onboarding/KYC, Prevenção a Fraude, Compliance/PLD, Crédito, Tesouraria |
 | 3 skills | `.claude/skills/` | `operacao-diaria` (roteiro), `politica-credito` (regras), `relatorio-executivo` (modelo) |
 | Travas de segurança | `.claude/settings.json` | Leitura liberada; bloquear, liberar, crédito e COAF **pedem aprovação humana**; Bash e escrita de arquivos negados |
